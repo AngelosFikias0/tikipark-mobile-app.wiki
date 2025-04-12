@@ -10,3 +10,7 @@
 
  Προχωρώντας λίγο παρακάτω, θα γράψουμε τον παρακάτω κώδικα μέσα στα άγκιστρα του `buildTypes`.
  ![build gradle fields](https://github.com/AngelosFikias0/TikiPark/blob/php-test/WikiImages/build_gradle_field.png) <br>
+
+ # 3. Χρήση των πεδίων στον κώδικα Java
+ Το πεδίο που ορίσαμε (και όποιο άλλο πεδίο μπορεί να έχετε ορίσει) μπορεί να χρησιμοποιηθεί στην Java με τον εξής τρόπο.
+ ![gradle fields usage](https://github.com/AngelosFikias0/TikiPark/blob/php-test/WikiImages/gradle_field_usage.png) <br>
